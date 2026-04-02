@@ -1,0 +1,15 @@
+{
+  "name": "projeto-gerador-qrcode-e-senhas",
+  "version": "1.0.0",
+  "description": "kit de utilidades para ecommerces",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node --env-file=.env src/index.js"
+  },
+  "author": "Emanuel",
+  "dependencies": {
+    "prompt": "^1.3.0",
+    "qrcode-terminal": "^0.12.0"
+  }
+}
